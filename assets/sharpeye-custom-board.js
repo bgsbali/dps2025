@@ -213,12 +213,12 @@ function getBasePriceOption() {
 
     let tier = null;
 
-    // Up to 5'6"
+    // Up to 5'7"
     if (
         feet < 5 ||
-        (feet === 5 && inches <= 6)
+        (feet === 5 && inches <= 7)
     ) {
-        tier = "Up to 5.6";
+        tier = "Up to 5.7";
     }
 
     // 5'8" - 6'5"
