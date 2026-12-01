@@ -3732,3 +3732,7 @@ cart-drawer-items {
 h2.banner__heading.inline-richtext.h1 {
     font-family: 'Anton', sans-serif !important;
 }
+
+.product-id-8927246745796 .price-item price-item--regular {
+  display: none;
+}
