@@ -149,11 +149,6 @@
         "disabled": false,
         "settings": {}
       },
-      "17745481618859153576": {
-        "type": "shopify://apps/genie-store-pickup/blocks/app-embed/e00f106c-bb7f-4e25-b11d-baff1a328f6b",
-        "disabled": true,
-        "settings": {}
-      },
       "3720565183479497137": {
         "type": "shopify://apps/globo-product-option/blocks/app-embed-block/fdc9fad5-1a0f-4bd4-9c8a-1af6a6eef6b8",
         "disabled": false,
@@ -209,6 +204,11 @@
           "agent_activator_font_size": 20,
           "agent_border_radius": 4
         }
+      },
+      "12458533300715717865": {
+        "type": "shopify://apps/easy-tickets-events/blocks/popup-embed/019d77ca-822f-7436-a4c1-81c50869a73b",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
