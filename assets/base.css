@@ -3734,5 +3734,5 @@ h2.banner__heading.inline-richtext.h1 {
 }
 
 .product-id-8927246745796 .price-item price-item--regular {
-  display: none;
+  display: none !important;
 }
